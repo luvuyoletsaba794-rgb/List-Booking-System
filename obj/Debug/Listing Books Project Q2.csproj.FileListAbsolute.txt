@@ -1,0 +1,8 @@
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\bin\Debug\Listing Books Project Q2.exe.config
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\bin\Debug\Listing Books Project Q2.exe
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\bin\Debug\Listing Books Project Q2.pdb
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\obj\Debug\Listing Books Project Q2.csproj.AssemblyReference.cache
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\obj\Debug\Listing Books Project Q2.csproj.CoreCompileInputs.cache
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\obj\Debug\Listing Books Project Q2.exe
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\obj\Debug\Listing Books Project Q2.pdb
+C:\Users\luvuy\source\repos\Listing Books Project Q2\Listing Books Project Q2\obj\Debug\Listing Books Project Q2.exe.config
